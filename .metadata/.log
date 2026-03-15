@@ -1,0 +1,26 @@
+!SESSION 2026-03-15 18:01:57.697 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.3
+java.vendor=Oracle Corporation
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product -keyring /Users/ankurjangra2004/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -product org.eclipse.epp.package.jee.product -keyring /Users/ankurjangra2004/.eclipse_keyring
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-15 18:02:00.260
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-15 18:02:11.847
+!MESSAGE Logback config file: /Users/ankurjangra2004/Desktop/book-store-management-servlet-jsp-jdbc-main/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.100.20250418-1315.xml
+!SESSION 2026-03-15 18:04:20.626 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.3
+java.vendor=Oracle Corporation
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product -keyring /Users/ankurjangra2004/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -product org.eclipse.epp.package.jee.product -keyring /Users/ankurjangra2004/.eclipse_keyring
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-15 18:04:22.829
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-15 18:04:28.785
+!MESSAGE Logback config file: /Users/ankurjangra2004/Desktop/book-store-management-servlet-jsp-jdbc-main/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.100.20250418-1315.xml
